@@ -1,0 +1,25 @@
+{
+  "pages": {
+    "/products/page": [
+      "static/chunks/9f1d4_next_dist_e02d9550._.js",
+      "static/chunks/dashboard_app_favicon_ico_mjs_ecd24128._.js",
+      "static/chunks/dashboard_app_global_d81dfdb3.css",
+      "static/chunks/9f1d4_780c6957._.js",
+      "static/chunks/dashboard_components_Sidebar_tsx_a3b5c5d8._.js",
+      "static/chunks/dashboard_app_layout_tsx_0c54ef10._.js",
+      "static/chunks/9f1d4_next_dist_client_components_builtin_global-error_1beaf2ed.js",
+      "static/chunks/9f1d4_1cd2a4bf._.js",
+      "static/chunks/dashboard_993e240a._.js",
+      "static/chunks/dashboard_app_products_page_jsx_1beaf2ed._.js",
+      "static/chunks/[turbopack]_browser_dev_hmr-client_hmr-client_ts_7aa8dd5f._.js",
+      "static/chunks/9f1d4_next_dist_compiled_react-dom_55f4c81e._.js",
+      "static/chunks/9f1d4_next_dist_compiled_next-devtools_index_19522cbf.js",
+      "static/chunks/9f1d4_next_dist_compiled_e6c5a958._.js",
+      "static/chunks/9f1d4_next_dist_client_fd239501._.js",
+      "static/chunks/9f1d4_next_dist_cb62c3e4._.js",
+      "static/chunks/9f1d4_@swc_helpers_cjs_79ec8595._.js",
+      "static/chunks/dashboard_a0ff3932._.js",
+      "static/chunks/turbopack-dashboard_8316af16._.js"
+    ]
+  }
+}
